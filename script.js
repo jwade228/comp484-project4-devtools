@@ -110,3 +110,14 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
         messageBox.slideDown(500);
       });
     }
+document.querySelector('#load-data').addEventListener('click', async () => {
+  const output = document.querySelector('#data-output');
+
+  try {
+    const response = await fetch('data.json');
+    const data = await response.json();
+    output.textContent = data.message;
+  } catch (error) {
+    output.textContent = 'Sorry, the data could not be loaded.';
+  }
+});
