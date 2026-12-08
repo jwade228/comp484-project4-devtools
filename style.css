@@ -95,7 +95,8 @@ main {
   .dashboard {
     min-width: 0;
     width: 100%;
-    max-width: 360px;
+    max-width: 500px;
+    flex: 1 1 300px;
     padding: 30px;
     background-color: #f8f9fa;
     color:#243447;
