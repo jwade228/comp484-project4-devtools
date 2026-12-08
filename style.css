@@ -121,6 +121,7 @@ main {
   }
   
   .button-container button {
+  flex: 1 1 100px;
   min-width: 100px;
   padding: 10px 13px;
   border: none;
